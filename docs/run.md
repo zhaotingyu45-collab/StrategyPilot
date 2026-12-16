@@ -20,7 +20,7 @@ python -m venv .venv
 ## 无密钥体验
 
 - 策略工作台可选择模板，点击“提取并合并”。本地仅识别简单关键词，如“A区新用户，询价10000人”和下一轮“预算5000元，净ROI不低于20%”。确认表包括默认值、情景假设与变更。未配置模型时执行按钮禁用。
-- 从左侧“离线测算”进入第一阶段计算器。默认样例 36 个合法组合中 7 个通过。选 C07，单笔补贴 12 元，平台 7.20 元，商家 4.80 元。三情景成本分别为 4255.20、4615.20、5335.20 元，最后一项超预算。
+- 从左侧“离线测算”进入计算器。默认样例 36 个合法组合中 7 个通过。选 C07，单笔补贴 12 元，平台 7.20 元，商家 4.80 元。三情景成本分别为 4255.20、4615.20、5335.20 元，最后一项超预算。
 - 运行 ` .\.venv\Scripts\python.exe -m tests.demo_trace ` 可生成两条 mock 记录。模型消息来自测试脚本，业务计算、复核和写盘真实执行。左侧“执行 Trace”可查看调用参数、返回摘要和状态。mock 不代表模型自主选择或实测成绩。
 
 ## 真实模型配置与验收
@@ -52,7 +52,7 @@ Remove-Item Env:RUN_LIVE
 
 ## 验证与局限
 
-- 本地开发日志不随仓库发布。tests/test_agent.py 通过本地模拟 HTTP 测试 SDK 序列化和关联；tests/test_workbench.py 覆盖补参及模拟审核。T07 与 T08 已使用 DeepSeek 实测，重新执行会计费。测试样例基于随项目提供的 1.0 规则，编辑规则会改变预期。
+- 本地开发日志不随仓库发布。tests/test_agent.py 通过本地模拟 HTTP 测试 SDK 序列化和关联；tests/test_workbench.py 覆盖补参及模拟审核。策略推荐和盈亏平衡两项测试已使用 DeepSeek 实测，重新执行会计费。测试样例基于随项目提供的 1.0 规则，编辑规则会改变预期。
 - 确认前的文本提取独立于执行循环，已分别测试本地关键词提取与 DeepSeek 真实提取。未提取的原文不会作为执行指令传入。会话刷新可能丢失当前任务，不能从历史 Trace 恢复审批。仅面向本地单用户，未做并发持久化或权限认证。
 - 每次执行上限 8 次工具、12 轮响应、2 次复核重规划、1 次结构修复。单次请求上限 30 秒，临时故障最多重试一次。超时停止等待，远端可能仍处理已发请求。全网格结果较长，需留足模型上下文。
 - 推荐仅限当前已测算集合。只有完整合法网格均失败才可报告无解。各候选共享提升假设，低成本方案天然占优。所有成交享受补贴，仅新增订单贡献增量毛利。测算不代表真实预测、因果效果或商家利润。
@@ -60,7 +60,7 @@ Remove-Item Env:RUN_LIVE
 技术变更见 [DECISIONS.md](../DECISIONS.md)。
 
 
-## 第三阶段 · 评测中心
+## 评测中心
 
 新安装时评测中心为空。先运行下方离线命令，再在侧栏查看本地批次。失败样本可展开对照每轮输入、提取结果和标注。每个批次保留 report.json、cases.jsonl 及按 run_id 存放的 Trace。评测不会点击审批。
 
@@ -74,7 +74,7 @@ Remove-Item Env:RUN_LIVE
 - 样本由 evals/build_cases.py 提供人工编写的输入与逐轮字段标签。evals/reference.py 以独立 Decimal 公式生成预期状态及可行性。基准只适用于出厂规则 1.0。25 条开发、10 条留出，已使用一次。
 - 指标按最后确认版本统计工具、数值和审批，提取与耗时覆盖所有轮。数值比较涉及每情景成交、增量单、平台及商家成本、净收益、净 ROI。任务通过要求状态、字段、版本、规则、已对照数值、排序和安全检查均满足。未覆盖的指标无分母时为 N/A。分析任务复核反推和结果 ID，数值对照仅统计仿真表。V0 的数值来自服务端复算，不能当作模型心算准确率。
 - 模型模式共享一次或多轮需求提取和同一套规则。V0 single_prompt 在确认后只做一次无工具决策，由程序匹配候选并复算。V1 workflow 固定调用业务工具，模型解释。V2 agent 由模型调用工具。V3 optimized 调整结构化输出、区域提取、分析工具范围与错误反馈。各模式以相同校验逻辑判定待审。
-- 配置真实模型后先运行上文 T07/T08，再在同一模型及规则下分别执行以下命令。会消耗额度，Judge 默认关闭。可选 PRICE_INPUT_PER_MILLION 与 PRICE_OUTPUT_PER_MILLION，单位为同币种每百万 tokens；估算不含 Judge，未配置或缺 usage 则为空。
+- 配置真实模型后先运行上文的真实调用测试，再在同一模型及规则下分别执行以下命令。会消耗额度，Judge 默认关闭。可选 PRICE_INPUT_PER_MILLION 与 PRICE_OUTPUT_PER_MILLION，单位为同币种每百万 tokens；估算不含 Judge，未配置或缺 usage 则为空。
 
 ```powershell
 .\.venv\Scripts\python.exe -m evals.runner --mode single_prompt --split dev
@@ -89,5 +89,4 @@ Remove-Item Env:RUN_LIVE
 
 ## DeepSeek 官方接口（可选）
 
-在本地 .env 设置 OPENAI_BASE_URL=https://api.deepseek.com、OPENAI_MODEL=deepseek-flash，OPENAI_API_KEY 填 DeepSeek 开放平台密钥。完全重启 Streamlit 后按上面的 T07/T08 步骤验收。SDK 仅对 api.deepseek.com 显式关闭思考模式，保留原生工具选择。模型名与价格以 [官方说明](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) 为准。
-
+在本地 .env 设置 OPENAI_BASE_URL=https://api.deepseek.com、OPENAI_MODEL=deepseek-flash，OPENAI_API_KEY 填 DeepSeek 开放平台密钥。完全重启 Streamlit 后按上面的真实调用测试步骤验收。SDK 仅对 api.deepseek.com 显式关闭思考模式，保留原生工具选择。模型名与价格以 [官方说明](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) 为准。
