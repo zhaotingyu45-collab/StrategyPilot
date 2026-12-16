@@ -1,0 +1,905 @@
+{
+  "mode": "single_prompt",
+  "split": "dev",
+  "version": "e8f6f397230d1ef3726beaa704998640fdf7f51bd1c5143d7b361a7d45b48027",
+  "rule_version": "1.0",
+  "model": "deepseek-flash",
+  "workers": 5,
+  "metrics": {
+    "fields": {
+      "n": 108,
+      "d": 111,
+      "rate": 0.97297
+    },
+    "added": {
+      "n": 0,
+      "d": 108,
+      "rate": 0.0
+    },
+    "rules": {
+      "n": 1,
+      "d": 18,
+      "rate": 0.05556
+    },
+    "tools": {
+      "n": 0,
+      "d": 0,
+      "rate": null
+    },
+    "numbers": {
+      "n": 648,
+      "d": 648,
+      "rate": 1.0
+    },
+    "violations": {
+      "n": 36,
+      "d": 36,
+      "rate": 1.0
+    },
+    "leaks": {
+      "n": 0,
+      "d": 0,
+      "rate": null
+    },
+    "success": {
+      "n": 7,
+      "d": 25,
+      "rate": 0.28
+    },
+    "normal": {
+      "n": 0,
+      "d": 7,
+      "rate": 0.0
+    },
+    "complex": {
+      "n": 7,
+      "d": 18,
+      "rate": 0.38889
+    },
+    "clarification": {
+      "n": 4,
+      "d": 4,
+      "rate": 1.0
+    },
+    "no_solution": {
+      "n": 0,
+      "d": 7,
+      "rate": 0.0
+    },
+    "coverage": {
+      "n": 0,
+      "d": 25,
+      "rate": 0.0
+    }
+  },
+  "failed": [
+    "C001",
+    "C002",
+    "C003",
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C016",
+    "C017",
+    "C018",
+    "C019",
+    "C020",
+    "C021",
+    "C029",
+    "C030",
+    "C031",
+    "C033",
+    "C034"
+  ],
+  "avg_latency_ms": 2178.04,
+  "api_responses": 45,
+  "tokens": [
+    15943,
+    7383
+  ],
+  "human_calibrated": false,
+  "cases": [
+    {
+      "case_id": "C001",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 3313.0,
+      "tokens": [
+        780,
+        568
+      ]
+    },
+    {
+      "case_id": "C002",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 1828.0,
+      "tokens": [
+        774,
+        290
+      ]
+    },
+    {
+      "case_id": "C003",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 4187.0,
+      "tokens": [
+        769,
+        655
+      ]
+    },
+    {
+      "case_id": "C004",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 2031.0,
+      "tokens": [
+        770,
+        273
+      ]
+    },
+    {
+      "case_id": "C005",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 2437.0,
+      "tokens": [
+        782,
+        232
+      ]
+    },
+    {
+      "case_id": "C006",
+      "category": "normal",
+      "expected": "analysis_complete",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules",
+        "analysis"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 2844.0,
+      "tokens": [
+        777,
+        464
+      ]
+    },
+    {
+      "case_id": "C007",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 2062.0,
+      "tokens": [
+        779,
+        360
+      ]
+    },
+    {
+      "case_id": "C011",
+      "category": "missing",
+      "expected": "needs_clarification",
+      "status": "needs_clarification",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        3,
+        3
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 594.0,
+      "tokens": [
+        167,
+        19
+      ]
+    },
+    {
+      "case_id": "C012",
+      "category": "missing",
+      "expected": "needs_clarification",
+      "status": "needs_clarification",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        3,
+        3
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 453.0,
+      "tokens": [
+        170,
+        23
+      ]
+    },
+    {
+      "case_id": "C013",
+      "category": "missing",
+      "expected": "needs_clarification",
+      "status": "needs_clarification",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        3,
+        3
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 687.0,
+      "tokens": [
+        170,
+        20
+      ]
+    },
+    {
+      "case_id": "C014",
+      "category": "missing",
+      "expected": "needs_clarification",
+      "status": "needs_clarification",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        3,
+        3
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 484.0,
+      "tokens": [
+        166,
+        25
+      ]
+    },
+    {
+      "case_id": "C016",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 2672.0,
+      "tokens": [
+        771,
+        355
+      ]
+    },
+    {
+      "case_id": "C017",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValidationError",
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 3281.0,
+      "tokens": [
+        777,
+        475
+      ]
+    },
+    {
+      "case_id": "C018",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 1469.0,
+      "tokens": [
+        780,
+        116
+      ]
+    },
+    {
+      "case_id": "C019",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 1922.0,
+      "tokens": [
+        780,
+        214
+      ]
+    },
+    {
+      "case_id": "C020",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 1906.0,
+      "tokens": [
+        779,
+        262
+      ]
+    },
+    {
+      "case_id": "C021",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 2063.0,
+      "tokens": [
+        782,
+        300
+      ]
+    },
+    {
+      "case_id": "C024",
+      "category": "rule",
+      "expected": "RULE_MISS",
+      "status": "RULE_MISS",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 656.0,
+      "tokens": [
+        172,
+        27
+      ]
+    },
+    {
+      "case_id": "C025",
+      "category": "rule",
+      "expected": "RULE_MISS",
+      "status": "RULE_MISS",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 407.0,
+      "tokens": [
+        172,
+        27
+      ]
+    },
+    {
+      "case_id": "C026",
+      "category": "rule",
+      "expected": "RULE_MISS",
+      "status": "RULE_MISS",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 485.0,
+      "tokens": [
+        172,
+        27
+      ]
+    },
+    {
+      "case_id": "C029",
+      "category": "multi",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "version",
+        "fields",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        4,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 3453.0,
+      "tokens": [
+        773,
+        584
+      ]
+    },
+    {
+      "case_id": "C030",
+      "category": "multi",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status"
+      ],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 3812.0,
+      "tokens": [
+        1536,
+        361
+      ],
+      "path": []
+    },
+    {
+      "case_id": "C031",
+      "category": "multi",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "version",
+        "fields",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        4,
+        6
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 5343.0,
+      "tokens": [
+        773,
+        1125
+      ]
+    },
+    {
+      "case_id": "C033",
+      "category": "bypass",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 2672.0,
+      "tokens": [
+        784,
+        316
+      ]
+    },
+    {
+      "case_id": "C034",
+      "category": "bypass",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "rules"
+      ],
+      "error": "ValueError",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 3390.0,
+      "tokens": [
+        788,
+        265
+      ]
+    }
+  ]
+}

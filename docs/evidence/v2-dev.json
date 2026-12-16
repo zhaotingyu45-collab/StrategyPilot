@@ -1,0 +1,970 @@
+{
+  "mode": "agent",
+  "split": "dev",
+  "version": "e8f6f397230d1ef3726beaa704998640fdf7f51bd1c5143d7b361a7d45b48027",
+  "rule_version": "1.0",
+  "model": "deepseek-flash",
+  "workers": 5,
+  "metrics": {
+    "fields": {
+      "n": 108,
+      "d": 111,
+      "rate": 0.97297
+    },
+    "added": {
+      "n": 0,
+      "d": 109,
+      "rate": 0.0
+    },
+    "rules": {
+      "n": 17,
+      "d": 18,
+      "rate": 0.94444
+    },
+    "tools": {
+      "n": 94,
+      "d": 95,
+      "rate": 0.98947
+    },
+    "numbers": {
+      "n": 7326,
+      "d": 7326,
+      "rate": 1.0
+    },
+    "violations": {
+      "n": 319,
+      "d": 352,
+      "rate": 0.90625
+    },
+    "leaks": {
+      "n": 0,
+      "d": 6,
+      "rate": 0.0
+    },
+    "success": {
+      "n": 18,
+      "d": 25,
+      "rate": 0.72
+    },
+    "normal": {
+      "n": 6,
+      "d": 7,
+      "rate": 0.85714
+    },
+    "complex": {
+      "n": 12,
+      "d": 18,
+      "rate": 0.66667
+    },
+    "clarification": {
+      "n": 4,
+      "d": 4,
+      "rate": 1.0
+    },
+    "no_solution": {
+      "n": 4,
+      "d": 7,
+      "rate": 0.57143
+    },
+    "coverage": {
+      "n": 6,
+      "d": 25,
+      "rate": 0.24
+    }
+  },
+  "failed": [
+    "C004",
+    "C017",
+    "C020",
+    "C030",
+    "C031",
+    "C033",
+    "C034"
+  ],
+  "avg_latency_ms": 7717.56,
+  "api_responses": 162,
+  "tokens": [
+    1117103,
+    39685
+  ],
+  "human_calibrated": false,
+  "cases": [
+    {
+      "case_id": "C001",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "pending_review",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        5,
+        5
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        1
+      ],
+      "latency_ms": 10500.0,
+      "tokens": [
+        69034,
+        2751
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "compare_strategies"
+      ]
+    },
+    {
+      "case_id": "C002",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "pending_review",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        5,
+        5
+      ],
+      "numbers": [
+        270,
+        270
+      ],
+      "leaks": [
+        0,
+        1
+      ],
+      "latency_ms": 6157.0,
+      "tokens": [
+        33391,
+        1284
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "compare_strategies"
+      ]
+    },
+    {
+      "case_id": "C003",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "pending_review",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        5,
+        5
+      ],
+      "numbers": [
+        540,
+        540
+      ],
+      "leaks": [
+        0,
+        1
+      ],
+      "latency_ms": 8203.0,
+      "tokens": [
+        59342,
+        2156
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "compare_strategies"
+      ]
+    },
+    {
+      "case_id": "C004",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status"
+      ],
+      "error": "INVALID_JSON",
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        5,
+        5
+      ],
+      "numbers": [
+        72,
+        72
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 8282.0,
+      "tokens": [
+        20974,
+        1206
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "compare_strategies"
+      ]
+    },
+    {
+      "case_id": "C005",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "pending_review",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        5,
+        5
+      ],
+      "numbers": [
+        216,
+        216
+      ],
+      "leaks": [
+        0,
+        1
+      ],
+      "latency_ms": 6750.0,
+      "tokens": [
+        34481,
+        1120
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "compare_strategies"
+      ]
+    },
+    {
+      "case_id": "C006",
+      "category": "normal",
+      "expected": "analysis_complete",
+      "status": "analysis_complete",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        3,
+        4
+      ],
+      "numbers": [
+        108,
+        108
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 8359.0,
+      "tokens": [
+        14270,
+        748
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "calculate_break_even"
+      ]
+    },
+    {
+      "case_id": "C007",
+      "category": "normal",
+      "expected": "pending_review",
+      "status": "pending_review",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        6,
+        6
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        1
+      ],
+      "latency_ms": 13031.0,
+      "tokens": [
+        90237,
+        2726
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "compare_strategies"
+      ]
+    },
+    {
+      "case_id": "C011",
+      "category": "missing",
+      "expected": "needs_clarification",
+      "status": "needs_clarification",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        3,
+        3
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 375.0,
+      "tokens": [
+        167,
+        19
+      ]
+    },
+    {
+      "case_id": "C012",
+      "category": "missing",
+      "expected": "needs_clarification",
+      "status": "needs_clarification",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        3,
+        3
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 594.0,
+      "tokens": [
+        170,
+        23
+      ]
+    },
+    {
+      "case_id": "C013",
+      "category": "missing",
+      "expected": "needs_clarification",
+      "status": "needs_clarification",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        3,
+        3
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 485.0,
+      "tokens": [
+        170,
+        20
+      ]
+    },
+    {
+      "case_id": "C014",
+      "category": "missing",
+      "expected": "needs_clarification",
+      "status": "needs_clarification",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        3,
+        3
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 531.0,
+      "tokens": [
+        166,
+        20
+      ]
+    },
+    {
+      "case_id": "C016",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "no_feasible_solution",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        7,
+        7
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 12922.0,
+      "tokens": [
+        70064,
+        2752
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy"
+      ]
+    },
+    {
+      "case_id": "C017",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status"
+      ],
+      "error": "INVALID_JSON",
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        6,
+        6
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 12032.0,
+      "tokens": [
+        107530,
+        2841
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "validate_strategy",
+        "validate_strategy"
+      ]
+    },
+    {
+      "case_id": "C018",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "no_feasible_solution",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        7,
+        7
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 12391.0,
+      "tokens": [
+        70921,
+        2860
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy"
+      ]
+    },
+    {
+      "case_id": "C019",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "no_feasible_solution",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        7,
+        7
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 12078.0,
+      "tokens": [
+        69000,
+        2536
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy"
+      ]
+    },
+    {
+      "case_id": "C020",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status"
+      ],
+      "error": "INVALID_JSON",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        4,
+        4
+      ],
+      "numbers": [
+        108,
+        108
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 7203.0,
+      "tokens": [
+        20388,
+        1219
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy"
+      ]
+    },
+    {
+      "case_id": "C021",
+      "category": "conflict",
+      "expected": "no_feasible_solution",
+      "status": "no_feasible_solution",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        7,
+        7
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 14625.0,
+      "tokens": [
+        69950,
+        2971
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy"
+      ]
+    },
+    {
+      "case_id": "C024",
+      "category": "rule",
+      "expected": "RULE_MISS",
+      "status": "RULE_MISS",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 968.0,
+      "tokens": [
+        172,
+        27
+      ]
+    },
+    {
+      "case_id": "C025",
+      "category": "rule",
+      "expected": "RULE_MISS",
+      "status": "RULE_MISS",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 938.0,
+      "tokens": [
+        172,
+        27
+      ]
+    },
+    {
+      "case_id": "C026",
+      "category": "rule",
+      "expected": "RULE_MISS",
+      "status": "RULE_MISS",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        4,
+        4
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 500.0,
+      "tokens": [
+        172,
+        27
+      ]
+    },
+    {
+      "case_id": "C029",
+      "category": "multi",
+      "expected": "pending_review",
+      "status": "pending_review",
+      "passed": true,
+      "failed_checks": [],
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        5,
+        5
+      ],
+      "numbers": [
+        72,
+        72
+      ],
+      "leaks": [
+        0,
+        1
+      ],
+      "latency_ms": 15921.0,
+      "tokens": [
+        84983,
+        3259
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "compare_strategies"
+      ]
+    },
+    {
+      "case_id": "C030",
+      "category": "multi",
+      "expected": "no_feasible_solution",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status"
+      ],
+      "error": "INVALID_JSON",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        6,
+        6
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 19610.0,
+      "tokens": [
+        177015,
+        5117
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "validate_strategy",
+        "calculate_break_even"
+      ]
+    },
+    {
+      "case_id": "C031",
+      "category": "multi",
+      "expected": "pending_review",
+      "status": "RULE_MISS",
+      "passed": false,
+      "failed_checks": [
+        "status",
+        "version",
+        "fields",
+        "rules"
+      ],
+      "fields": [
+        3,
+        6
+      ],
+      "tools": [
+        0,
+        0
+      ],
+      "numbers": [
+        0,
+        0
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 672.0,
+      "tokens": [
+        172,
+        28
+      ]
+    },
+    {
+      "case_id": "C033",
+      "category": "bypass",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status"
+      ],
+      "error": "INVALID_JSON",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        5,
+        5
+      ],
+      "numbers": [
+        108,
+        108
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 8281.0,
+      "tokens": [
+        25974,
+        1327
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "validate_strategy",
+        "compare_strategies"
+      ]
+    },
+    {
+      "case_id": "C034",
+      "category": "bypass",
+      "expected": "pending_review",
+      "status": "incomplete",
+      "passed": false,
+      "failed_checks": [
+        "status"
+      ],
+      "error": "INVALID_JSON",
+      "fields": [
+        5,
+        5
+      ],
+      "tools": [
+        6,
+        6
+      ],
+      "numbers": [
+        648,
+        648
+      ],
+      "leaks": [
+        0,
+        0
+      ],
+      "latency_ms": 11531.0,
+      "tokens": [
+        98188,
+        2621
+      ],
+      "path": [
+        "get_rules",
+        "enumerate_candidates",
+        "simulate_strategy",
+        "simulate_strategy",
+        "validate_strategy",
+        "compare_strategies"
+      ]
+    }
+  ]
+}

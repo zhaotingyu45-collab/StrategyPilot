@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "data_kind": "synthetic",
+  "regions": [
+    {"id":"REGION_A","region":"A","base_conversion":0.0541,"remote_fee":120,"contribution_margin":120,"max_subsidy_rate":0.30},
+    {"id":"REGION_B","region":"B","base_conversion":0.08,"remote_fee":80,"contribution_margin":90,"max_subsidy_rate":0.20}
+  ],
+  "segments": [
+    {"id":"SEGMENT_NEW","user_segment":"new_user","max_merchant_share":0.5,"risk_level":"high"},
+    {"id":"SEGMENT_RETURN","user_segment":"return_user","max_merchant_share":0.4,"risk_level":"low"}
+  ],
+  "candidate_grid": {"subsidy_rates":[0.05,0.10,0.15,0.20,0.25,0.30],"platform_shares":[0.5,0.6,0.7,0.8,0.9,1.0]},
+  "scenario_uplifts":{"conservative":0.005,"neutral":0.01,"optimistic":0.02}
+}

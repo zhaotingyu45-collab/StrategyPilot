@@ -1,0 +1,15 @@
+.venv/
+.env*
+!.env.example
+__pycache__/
+.pytest_cache/
+outputs/
+*.log
+.streamlit/secrets.toml
+# Local project notes and private working material
+/PRD.md
+/AGENTS.md
+/data/history/
+*.pem
+*.key
+*.zip
